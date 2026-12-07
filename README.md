@@ -26,6 +26,10 @@ This tool takes a structured directory of JavaScript or JSON files and compiles 
 ```console
 npm install https://github.com/webmandesign/compile-theme-json
 ```
+or:
+```console
+npm install https://github.com/webmandesign/compile-theme-json --allow-git=all
+```
 
 2. Create JavaScript compiler file:
 ```js
