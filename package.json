@@ -1,7 +1,10 @@
 {
-	"name": "compile-theme-json",
+	"name": "@webmandesign/compile-theme-json",
 	"version": "1.0.0",
 	"description": "The Compile Theme JSON recursively merges JSON and JavaScript files into a single theme.json file.",
+	"author": "WebMan Design, Oliver Juhas, Darren Cooney (darren.cooney@gmail.com)",
+	"homepage": "https://github.com/webmandesign/compile-theme-json#readme",
+	"license": "MIT",
 	"source": "src/index.js",
 	"main": "dist/index.js",
 	"module": "dist/index.module.js",
@@ -23,8 +26,6 @@
 	"files": [
 		"dist"
 	],
-	"author": "WebMan Design, Oliver Juhas, Darren Cooney (darren.cooney@gmail.com)",
-	"license": "MIT",
 	"bugs": {
 		"url": "https://github.com/webmandesign/compile-theme-json/issues"
 	},
