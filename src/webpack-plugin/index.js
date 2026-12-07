@@ -19,7 +19,7 @@ const defaults = {
 class CompileThemeJson {
 
 	constructor( options ) {
-		this.name    = 'theme-json-compiler';
+		this.name    = 'compile-theme-json';
 		this.options = options;
 	}
 
