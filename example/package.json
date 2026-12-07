@@ -1,0 +1,9 @@
+{
+	"name": "my-theme",
+	"description": "WordPress theme",
+	"scripts": {
+		"build:json": "node includes/json/theme.json.js",
+		"build:json.min": "node includes/json/theme.json.js --min"
+	},
+	...
+}

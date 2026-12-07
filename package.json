@@ -1,0 +1,44 @@
+{
+	"name": "compile-theme-json",
+	"version": "1.0.0",
+	"description": "The Compile Theme JSON recursively merges JSON and JavaScript files into a single theme.json file.",
+	"source": "src/index.js",
+	"main": "dist/index.js",
+	"module": "dist/index.module.js",
+	"types": "dist/index.d.ts",
+	"exports": {
+		"types": "./dist/index.d.ts",
+		"import": "./dist/index.module.js",
+		"require": "./dist/index.js",
+		"default": "./dist/index.module.js"
+	},
+	"scripts": {
+		"dev": "microbundle watch --target node --format cjs,es",
+		"build": "rm -rf dist && microbundle --target node --format cjs,es"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/webmandesign/compile-theme-json.git"
+	},
+	"files": [
+		"dist"
+	],
+	"author": "WebMan Design, Oliver Juhas, Darren Cooney (darren.cooney@gmail.com)",
+	"license": "MIT",
+	"bugs": {
+		"url": "https://github.com/webmandesign/compile-theme-json/issues"
+	},
+	"keywords": [
+		"generator",
+		"theme.json",
+		"theme json",
+		"WordPress",
+		"WordPress Theme JSON",
+		"webpack",
+		"webpack-plugin",
+		"plugin"
+	],
+	"devDependencies": {
+		"microbundle": "^0.15.1"
+	}
+}
