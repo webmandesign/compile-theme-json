@@ -35,7 +35,7 @@ npm install https://github.com/webmandesign/compile-theme-json --allow-git=all
 ```js
 // my-theme/includes/json/theme/theme.json.js
 const
-	{ compileJSON } = require( 'compile-theme-json' ),
+	{ compileJSON } = require( '@webmandesign/compile-theme-json' ),
 	{ argv }        = require( 'node:process' ),
 	param           = argv[2] ?? '';
 
